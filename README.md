@@ -20,8 +20,11 @@ Nucleo-G474RE 보드로 STM32 레지스터/HAL을 실습하는 저장소이다. 
 | [TimerCounter](TimerCounter) | TIM1 업데이트 인터럽트(PSC/ARR)로 1초마다 LED(PA5) 토글 |
 | [UART](UART) | USART1(PC4/PC5, 9600bps) 레지스터 설정, 블루투스 모듈(BT04-A)로 PC와 에코 통신 |
 | [UART_HAL](UART_HAL) | UART와 같은 설정을 CubeMX + HAL로 구현, A~Z a~z 반복 송신 (`usart.c`에 HAL 함수 위치·레지스터 대응 주석) |
+| [SPI_test](SPI_test) | SPI1 루프백 테스트(MOSI↔MISO 연결)로 MCU 쪽 SPI 설정 확인 (CubeMX + HAL) |
+| [SPI_test_one_BMP280](SPI_test_one_BMP280) | BMP280 기압·온도 센서 1개의 raw 값(20비트)을 SPI로 읽기 (HAL) |
+| [SPI_test_two_BMP280](SPI_test_two_BMP280) | SPI 버스 하나에 BMP280 2개를 연결하고 CS로 골라 읽기 (HAL, 센서 하나는 재납땜 후 확인 예정) |
 | [STM32G474RE](STM32G474RE) | 바람(chcbaram) "STM32 펌웨어 기초" 시리즈 실습 (HAL 기반, USB CDC 진행 중) |
 
 각 프로젝트의 세부 내용(레지스터 설명, 진행 상황, 남은 작업 등)은 해당 폴더의 `README.md`를 참고. `LED_ON_OFF_Res`와 `LED_Switch`는 README 없이 소스 주석에 설명이 있다.
 
-이후 라인트레이서에 쓰는 실습(TCRT5000 2채널 ADC + DMA 등, HAL 기반)은 [Line_Tracer](https://github.com/DoHyun0226/Line_Tracer) 저장소의 `Project_code`에서 이어서 진행한다.
+라인트레이서에 쓰는 실습(TCRT5000 2채널 ADC + DMA 등, HAL 기반)은 [Line_Tracer](https://github.com/DoHyun0226/Line_Tracer) 저장소의 `Project_code`에서 진행하고, SPI처럼 그 밖의 실습은 이 저장소에 이어서 추가한다.

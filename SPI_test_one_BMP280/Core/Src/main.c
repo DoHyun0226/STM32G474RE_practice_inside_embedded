@@ -52,8 +52,8 @@ static const uint8_t BMP_CTRL_MEAS[2] = {0xF4 & 0x7F, 0x2B};  // 온도 x1, 기�
 static const uint8_t BMP_CTRL_MEAS_SIZE = sizeof(BMP_CTRL_MEAS);
 
 
-static const uint8_t BMP_PRESS = 0xF7; // 압력 읽기
-static const uint8_t BMP_TEMP  = 0xFA; // 온도 읽기
+static const uint8_t BMP_PRESS = 0xF7; // 기압 시작 주소 (여기서부터 6바이트를 읽으면 온도까지 포함)
+static const uint8_t BMP_TEMP  = 0xFA; // 온도 시작 주소 (지금은 사용 안 함)
 
 static int32_t press = 0;
 static int32_t temp = 0;

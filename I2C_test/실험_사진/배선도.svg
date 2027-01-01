@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 860" width="900" height="860" font-family="'Malgun Gothic','Noto Sans KR',sans-serif">
+<title>BMP280 I2C 배선도</title>
+<rect x="0" y="0" width="900" height="860" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="40" y="42" font-size="22" text-anchor="start" fill="#222" font-weight="700">NUCLEO-G474RE ↔ BMP280 (I2C)</text>
+<rect x="40" y="70" width="250" height="410" rx="10" fill="#f3f5f8" stroke="#5b6675" stroke-width="2"/>
+<rect x="640" y="70" width="220" height="410" rx="10" fill="#efe6f7" stroke="#6b3fa0" stroke-width="2"/>
+<text x="165" y="102" font-size="17" text-anchor="middle" fill="#222" font-weight="700">NUCLEO-G474RE</text>
+<text x="750" y="102" font-size="17" text-anchor="middle" fill="#222" font-weight="700">BMP280 모듈</text>
+<line x1="290" y1="145" x2="640" y2="145" stroke="#d62828" stroke-width="4"/>
+<line x1="590" y1="145" x2="590" y2="201" stroke="#d62828" stroke-width="4"/>
+<line x1="590" y1="201" x2="640" y2="201" stroke="#d62828" stroke-width="4"/>
+<circle cx="590" cy="145" r="6" fill="#d62828"/>
+<line x1="290" y1="445" x2="640" y2="445" stroke="#333333" stroke-width="4"/>
+<line x1="590" y1="397" x2="590" y2="445" stroke="#333333" stroke-width="4"/>
+<line x1="590" y1="397" x2="640" y2="397" stroke="#333333" stroke-width="4"/>
+<circle cx="590" cy="445" r="6" fill="#333333"/>
+<line x1="370" y1="145" x2="370" y2="285" stroke="#777" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="430" y1="145" x2="430" y2="341" stroke="#777" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="290" y1="285" x2="640" y2="285" stroke="#e07b00" stroke-width="4"/>
+<path d="M612 276L630 285L612 294Z" fill="#e07b00"/>
+<line x1="290" y1="341" x2="640" y2="341" stroke="#1d6fd1" stroke-width="4"/>
+<path d="M612 332L630 341L612 350Z" fill="#1d6fd1"/>
+<path d="M318 332L300 341L318 350Z" fill="#1d6fd1"/>
+<rect x="360" y="185" width="20" height="50" rx="2" fill="#fff" stroke="#777" stroke-width="2.5"/>
+<circle cx="370" cy="145" r="6" fill="#d62828"/>
+<circle cx="370" cy="285" r="6" fill="#e07b00"/>
+<rect x="420" y="185" width="20" height="50" rx="2" fill="#fff" stroke="#777" stroke-width="2.5"/>
+<circle cx="430" cy="145" r="6" fill="#d62828"/>
+<circle cx="430" cy="341" r="6" fill="#1d6fd1"/>
+<text x="450" y="207" font-size="14" text-anchor="start" fill="#555" font-weight="700">풀업 4.7kΩ × 2</text>
+<text x="450" y="227" font-size="14" text-anchor="start" fill="#555" font-weight="400">모듈에 없을 때만</text>
+<circle cx="290" cy="145" r="7" fill="#fff" stroke="#d62828" stroke-width="3"/>
+<circle cx="640" cy="145" r="7" fill="#fff" stroke="#d62828" stroke-width="3"/>
+<text x="272" y="151" font-size="18" text-anchor="end" fill="#222" font-weight="700">3V3</text>
+<text x="658" y="151" font-size="18" text-anchor="start" fill="#222" font-weight="700">VCC</text>
+<text x="62" y="151" font-size="15" text-anchor="start" fill="#555" font-weight="400">3.3V</text>
+<circle cx="290" cy="285" r="7" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="640" cy="285" r="7" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="272" y="291" font-size="18" text-anchor="end" fill="#222" font-weight="700">CN7 17번</text>
+<text x="658" y="291" font-size="18" text-anchor="start" fill="#222" font-weight="700">SCL</text>
+<text x="62" y="291" font-size="15" text-anchor="start" fill="#555" font-weight="400">PA15</text>
+<circle cx="290" cy="341" r="7" fill="#fff" stroke="#1d6fd1" stroke-width="3"/>
+<circle cx="640" cy="341" r="7" fill="#fff" stroke="#1d6fd1" stroke-width="3"/>
+<text x="272" y="347" font-size="18" text-anchor="end" fill="#222" font-weight="700">CN7 21번</text>
+<text x="658" y="347" font-size="18" text-anchor="start" fill="#222" font-weight="700">SDA</text>
+<text x="62" y="347" font-size="15" text-anchor="start" fill="#555" font-weight="400">PB7</text>
+<circle cx="290" cy="445" r="7" fill="#fff" stroke="#333333" stroke-width="3"/>
+<circle cx="640" cy="445" r="7" fill="#fff" stroke="#333333" stroke-width="3"/>
+<text x="272" y="451" font-size="18" text-anchor="end" fill="#222" font-weight="700">GND</text>
+<text x="658" y="451" font-size="18" text-anchor="start" fill="#222" font-weight="700">GND</text>
+<circle cx="640" cy="201" r="7" fill="#fff" stroke="#d62828" stroke-width="3"/>
+<text x="658" y="207" font-size="18" text-anchor="start" fill="#222" font-weight="700">CSB</text>
+<text x="845" y="207" font-size="14" text-anchor="end" fill="#555" font-weight="400">I2C 선택</text>
+<circle cx="640" cy="397" r="7" fill="#fff" stroke="#333333" stroke-width="3"/>
+<text x="658" y="403" font-size="18" text-anchor="start" fill="#222" font-weight="700">SDO</text>
+<text x="845" y="403" font-size="14" text-anchor="end" fill="#555" font-weight="400">주소 0x76</text>
+<text x="330" y="135" font-size="15" text-anchor="middle" fill="#d62828" font-weight="700">전원</text>
+<text x="520" y="275" font-size="15" text-anchor="middle" fill="#e07b00" font-weight="700">SCL (클록)</text>
+<text x="520" y="331" font-size="15" text-anchor="middle" fill="#1d6fd1" font-weight="700">SDA (데이터)</text>
+<text x="465" y="435" font-size="15" text-anchor="middle" fill="#333333" font-weight="700">GND</text>
+<line x1="40" y1="512" x2="860" y2="512" stroke="#ccd2da" stroke-width="1"/>
+<text x="40" y="546" font-size="17" text-anchor="start" fill="#222" font-weight="700">CN7 핀 위치</text>
+<text x="40" y="572" font-size="14" text-anchor="start" fill="#555" font-weight="400">USB가 위로 가게 놓았을 때 왼쪽 커넥터, 바깥 줄이 홀수</text>
+<rect x="150" y="594" width="100" height="210" rx="6" fill="#0b1f4b" stroke="none" stroke-width="2"/>
+<circle cx="176" cy="616" r="15" fill="#3a4a72" stroke="#fff" stroke-width="1.5"/>
+<text x="176" y="621" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">15</text>
+<circle cx="224" cy="616" r="15" fill="#3a4a72" stroke="#fff" stroke-width="1.5"/>
+<text x="224" y="621" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">16</text>
+<text x="138" y="622" font-size="15" text-anchor="end" fill="#777" font-weight="400">PA14</text>
+<text x="262" y="622" font-size="15" text-anchor="start" fill="#777" font-weight="400">3V3</text>
+<circle cx="176" cy="657" r="15" fill="#e07b00" stroke="#fff" stroke-width="1.5"/>
+<text x="176" y="662" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">17</text>
+<circle cx="224" cy="657" r="15" fill="#3a4a72" stroke="#fff" stroke-width="1.5"/>
+<text x="224" y="662" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">18</text>
+<text x="138" y="663" font-size="15" text-anchor="end" fill="#e07b00" font-weight="700">PA15 (SCL)</text>
+<text x="262" y="663" font-size="15" text-anchor="start" fill="#d62828" font-weight="700">5V ← 꽂지 말 것</text>
+<circle cx="176" cy="698" r="15" fill="#3a4a72" stroke="#fff" stroke-width="1.5"/>
+<text x="176" y="703" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">19</text>
+<circle cx="224" cy="698" r="15" fill="#3a4a72" stroke="#fff" stroke-width="1.5"/>
+<text x="224" y="703" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">20</text>
+<text x="138" y="704" font-size="15" text-anchor="end" fill="#777" font-weight="400">GND</text>
+<text x="262" y="704" font-size="15" text-anchor="start" fill="#777" font-weight="400">GND</text>
+<circle cx="176" cy="739" r="15" fill="#1d6fd1" stroke="#fff" stroke-width="1.5"/>
+<text x="176" y="744" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">21</text>
+<circle cx="224" cy="739" r="15" fill="#3a4a72" stroke="#fff" stroke-width="1.5"/>
+<text x="224" y="744" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">22</text>
+<text x="138" y="745" font-size="15" text-anchor="end" fill="#1d6fd1" font-weight="700">PB7 (SDA)</text>
+<text x="262" y="745" font-size="15" text-anchor="start" fill="#777" font-weight="400">GND</text>
+<circle cx="176" cy="780" r="15" fill="#3a4a72" stroke="#fff" stroke-width="1.5"/>
+<text x="176" y="785" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">23</text>
+<circle cx="224" cy="780" r="15" fill="#3a4a72" stroke="#fff" stroke-width="1.5"/>
+<text x="224" y="785" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">24</text>
+<text x="138" y="786" font-size="15" text-anchor="end" fill="#777" font-weight="400">PC13</text>
+<text x="262" y="786" font-size="15" text-anchor="start" fill="#d62828" font-weight="700">VIN ← 꽂지 말 것</text>
+<text x="460" y="546" font-size="17" text-anchor="start" fill="#222" font-weight="700">모듈 핀 순서</text>
+<text x="460" y="572" font-size="14" text-anchor="start" fill="#555" font-weight="400">센서(은색 캡)가 위로 보이게 꽂았을 때, 글씨는 뒷면</text>
+<rect x="460" y="634" width="400" height="150" rx="8" fill="#6b3fa0" stroke="none" stroke-width="2"/>
+<circle cx="510" cy="746" r="20" fill="#fff" stroke="#d8d8d8" stroke-width="5"/>
+<circle cx="810" cy="746" r="20" fill="#fff" stroke="#d8d8d8" stroke-width="5"/>
+<rect x="638" y="716" width="44" height="40" rx="3" fill="#cfd3d8" stroke="#8b9199" stroke-width="2"/>
+<circle cx="648" cy="726" r="3" fill="#333"/>
+<text x="500" y="624" font-size="14" text-anchor="middle" fill="#333333" font-weight="700">GND</text>
+<circle cx="500" cy="656" r="10" fill="#e9c46a" stroke="#fff" stroke-width="2"/>
+<text x="500" y="690" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">SDO</text>
+<text x="564" y="624" font-size="14" text-anchor="middle" fill="#d62828" font-weight="700">3V3</text>
+<circle cx="564" cy="656" r="10" fill="#e9c46a" stroke="#fff" stroke-width="2"/>
+<text x="564" y="690" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">CSB</text>
+<text x="628" y="624" font-size="14" text-anchor="middle" fill="#1d6fd1" font-weight="700">PB7</text>
+<circle cx="628" cy="656" r="10" fill="#e9c46a" stroke="#fff" stroke-width="2"/>
+<text x="628" y="690" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">SDA</text>
+<text x="692" y="624" font-size="14" text-anchor="middle" fill="#e07b00" font-weight="700">PA15</text>
+<circle cx="692" cy="656" r="10" fill="#e9c46a" stroke="#fff" stroke-width="2"/>
+<text x="692" y="690" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">SCL</text>
+<text x="756" y="624" font-size="14" text-anchor="middle" fill="#333333" font-weight="700">GND</text>
+<circle cx="756" cy="656" r="10" fill="#e9c46a" stroke="#fff" stroke-width="2"/>
+<text x="756" y="690" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">GND</text>
+<text x="820" y="624" font-size="14" text-anchor="middle" fill="#d62828" font-weight="700">3V3</text>
+<circle cx="820" cy="656" r="10" fill="#e9c46a" stroke="#fff" stroke-width="2"/>
+<text x="820" y="690" font-size="15" text-anchor="middle" fill="#fff" font-weight="700">VCC</text>
+<text x="40" y="838" font-size="15" text-anchor="start" fill="#d62828" font-weight="700">3.3V만 연결한다 (5V 금지). CSB는 전원을 켤 때부터 3.3V여야 I2C로 동작한다.</text>
+</svg>

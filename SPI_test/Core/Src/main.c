@@ -24,6 +24,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include <stdio.h>
 
 /* USER CODE END Includes */
 
@@ -100,6 +101,7 @@ int main(void)
   while (1)
   {
 		HAL_SPI_TransmitReceive(&hspi1, &tx, &rx, 1, 100);
+		printf("tx = %u, rx = %u\r\n", tx, rx);
 		if (tx >= 127)
 		{
 			tx = 0;

@@ -140,6 +140,12 @@ void HAL_UART_MspDeInit(UART_HandleTypeDef* uartHandle)
 }
 
 /* USER CODE BEGIN 1 */
-
+/* printf -> _write(syscalls.c) -> 여기서 한 글자씩 LPUART1(ST-LINK 가상 COM 포트)로 송신 */
+int __io_putchar(int ch)
+{
+	uint8_t c = (uint8_t)ch;
+	HAL_UART_Transmit(&hlpuart1, &c, 1, 100);
+	return ch;
+}
 /* USER CODE END 1 */
 

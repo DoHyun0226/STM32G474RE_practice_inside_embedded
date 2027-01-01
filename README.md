@@ -23,6 +23,7 @@ Nucleo-G474RE 보드로 STM32 레지스터/HAL을 실습하는 저장소이다. 
 | [SPI_test](SPI_test) | SPI1 루프백 테스트(MOSI↔MISO 연결)로 MCU 쪽 SPI 설정 확인 (CubeMX + HAL) |
 | [SPI_test_one_BMP280](SPI_test_one_BMP280) | BMP280 기압·온도 센서 1개의 raw 값(20비트)을 SPI로 읽기 (HAL) |
 | [SPI_test_two_BMP280](SPI_test_two_BMP280) | SPI 버스 하나에 BMP280 2개를 연결하고 CS로 골라 읽기 (HAL, 센서 하나는 재납땜 후 확인 예정) |
+| [I2C_test](I2C_test) | BMP280의 칩 ID와 raw 값을 I2C로 읽는 예제, I2C 프로토콜 정리 (HAL, 센서 연결 확인 예정) |
 | [STM32G474RE](STM32G474RE) | 바람(chcbaram) "STM32 펌웨어 기초" 시리즈 실습 (HAL 기반, USB CDC 진행 중) |
 
 각 프로젝트의 세부 내용(레지스터 설명, 진행 상황, 남은 작업 등)은 해당 폴더의 `README.md`를 참고. `LED_ON_OFF_Res`와 `LED_Switch`는 README 없이 소스 주석에 설명이 있다.
